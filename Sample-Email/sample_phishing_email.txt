@@ -1,0 +1,21 @@
+TRAINING SAMPLE — FICTIONAL EMAIL
+
+From: "Example Account Team" <notice@example.invalid>
+Reply-To: support@example.invalid
+To: employee@example.test
+Subject: Action required: review your account
+Date: Mon, 21 Dec 2026 09:15:00 +0000
+
+Hello,
+
+This fictional training message asks the recipient to review an account urgently.
+The example link below uses a reserved example domain and is not a live login page:
+
+hxxps://account-review.example.invalid/login
+
+Do not open links in suspicious messages. In a real investigation, preserve the original
+message and inspect the actual URL and headers using approved procedures.
+
+TRAINING NOTE:
+- example.invalid and example.test are reserved example domains.
+- This sample is synthetic and does not represent a real campaign.
